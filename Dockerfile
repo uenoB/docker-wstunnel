@@ -1,4 +1,4 @@
-FROM rust:1.95-trixie AS build
+FROM rust:1.99-trixie AS build
 WORKDIR /root
 ARG VERSION
 COPY v$VERSION.tar.gz /root
